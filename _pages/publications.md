@@ -8,9 +8,9 @@ If you have problems accessing any of these publications, please [contact](/cont
 
 ## Work in progress
 
+Hünteler, Bettina, Bedük, Selçuk, Dorjnyambuu, Byambasuren & Lersch, Philipp M. (2026): Who Loses Advantage? Intergenerational Downward Mobility in Homeownership across Europe. doi: [10.31235/osf.io/gqbp6_v1](https://doi.org/10.31235/osf.io/gqbp6_v1) \| [Replication files](https://doi.org/10.5281/zenodo.24532445)
 
-
-Lersch, Philipp M., Trinh, Nhat An & Kaiser, Caspar (2026): One Class, Many Trajectories? On the Similarity of Wage Mobility Within Occupation-Based Classes. doi:  [10.31235/osf.io/k6atw_v2](https://doi.org/10.31235/osf.io/k6atw_v2)
+Lersch, Philipp M., Trinh, Nhat An & Kaiser, Caspar (2026): One Class, Many Trajectories? On the Similarity of Wage Mobility Within Occupation-Based Classes. doi: [10.31235/osf.io/k6atw_v2](https://doi.org/10.31235/osf.io/k6atw_v2)
 
 Trinh, Nhat An, Lersch, Philipp M. & Schunck, Reinhard (2023): Dynamics of Wealth Homogamy in Couples. doi: [10.31235/osf.io/yrjpf](https://doi.org/10.31235/osf.io/yrjpf)
 
