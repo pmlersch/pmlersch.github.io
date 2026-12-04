@@ -20,15 +20,15 @@ Trinh, Nhat An, Lersch, Philipp M. & Schunck, Reinhard (2023): Dynamics of Wealt
 
 Bedük, Selçuk, Benassi, Enrico & Lersch, Philipp M. (Forthcoming): Are the children of homeowners increasingly advantaged? Trends in relative and absolute mobility of homeownership in Europe. *European Sociological Review*. doi: [10.1093/esr/jcag026](https://doi.org/10.1093/esr/jcag026) \| [Preprint](https://doi.org/10.31219/osf.io/zdu2n_v1)
 
-Lersch, Philipp M., Leturcq, Marion & Sesser, Franziska (Forthcoming): Roadmap to Wealth: Mapping Analytical Choices Through a Multiverse Analysis of Wealth Returns to Education. *methods, data, analyses*.
-
 Lersch, Philipp M., Schnitzlein, Daniel D., Pfeffer, Fabian T. & Grabka, Markus M. (Forthcoming): Wealth among Siblings in Germany. *European Sociological Review*. [Preprint](https://docs.iza.org/dp19035.pdf) \| [Replication files](https://doi.org/10.5281/zenodo.23394215)
 
 #### 2026
 
-Klein, Lisa, Lersch, Philipp M. & Longmuir, Maximilian (2026): Wealth Inequality among Families in a Changing Demographic Landscape: Evidence from Germany, 1988–2017. *Demography* 12877885. doi: [10.1215/00703370-12877885](https://doi.org/10.1215/00703370-12877885) \| [Preprint](https://doi.org/10.31235/osf.io/jh5xp_v1) \| [Replication files](https://doi.org/10.17605/OSF.IO/P8FGM)
+Klein, Lisa, Lersch, Philipp M. & Longmuir, Maximilian (2026): Wealth Inequality among Families in a Changing Demographic Landscape: Evidence from Germany, 1988–2017. *Demography* 63 (5). 1663--1689. doi: [10.1215/00703370-12877885](https://doi.org/10.1215/00703370-12877885) \| [Preprint](https://doi.org/10.31235/osf.io/jh5xp_v1) \| [Replication files](https://doi.org/10.17605/OSF.IO/P8FGM)
 
 Lam, Anastasia & Lersch, Philipp M. (2026): Diffusion of cumulative advantage? How wealth and health trajectories co-evolve across the life course among older adults. *The Journals of Gerontology, Series B: Psychological Sciences and Social Sciences* 81 (9). gbag115. doi: [10.1093/geronb/gbag115](https://doi.org/10.1093/geronb/gbag115) \| [Replication files](https://doi.org/10.17605/OSF.IO/J6G7M)
+
+Lersch, Philipp M., Leturcq, Marion & Sesser, Franziska (2026): Roadmap to Wealth: Mapping Analytical Choices Through a Multiverse Analysis of Wealth Returns to Education. *methods, data, analyses* published online. doi: [10.25521/mda.1041](https://doi.org/10.25521/mda.1041) \| [Replication files](https://osf.io/a78sn)
 
 Schnitzlein, Daniel D., Lersch, Philipp M. & Wiborg, Øyvind N. (2026): Intragenerational Mobility in Wealth in Germany, Norway, and Britain: Descriptive Evidence. *Research in Social Stratification and Mobility*. 101206. doi: [10.1016/j.rssm.2026.101206](https://doi.org/10.1016/j.rssm.2026.101206) \| [Preprint](https://docs.iza.org/dp18596.pdf) \| [Replication files](https://doi.org/10.17605/OSF.IO/PRWY7)
 
