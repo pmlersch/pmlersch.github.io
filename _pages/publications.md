@@ -10,6 +10,8 @@ If you have problems accessing any of these publications, please [contact](/cont
 
 Hünteler, Bettina, Bedük, Selçuk, Dorjnyambuu, Byambasuren & Lersch, Philipp M. (2026): Who Loses Advantage? Intergenerational Downward Mobility in Homeownership across Europe. doi: [10.31235/osf.io/gqbp6_v1](https://doi.org/10.31235/osf.io/gqbp6_v1) \| [Replication files](https://doi.org/10.5281/zenodo.24532445)
 
+Lersch, Philipp M., Bedük, Selçuk, Benassi, Enrico, Medgyesi, Márton & Imkamp, Jakob (2026): The Intergenerational Persistence of Homeownership: A Systematic Review and Meta-Analysis. In preparation. [[Preregistration](https://doi.org/10.17605/OSF.IO/AXC3M)]
+
 Lersch, Philipp M., Trinh, Nhat An & Kaiser, Caspar (2026): One Class, Many Trajectories? On the Similarity of Wage Mobility Within Occupation-Based Classes. doi: [10.31235/osf.io/k6atw_v2](https://doi.org/10.31235/osf.io/k6atw_v2)
 
 Trinh, Nhat An, Lersch, Philipp M. & Schunck, Reinhard (2023): Dynamics of Wealth Homogamy in Couples. doi: [10.31235/osf.io/yrjpf](https://doi.org/10.31235/osf.io/yrjpf)
@@ -20,7 +22,7 @@ Trinh, Nhat An, Lersch, Philipp M. & Schunck, Reinhard (2023): Dynamics of Wealt
 
 Bedük, Selçuk, Benassi, Enrico & Lersch, Philipp M. (Forthcoming): Are the children of homeowners increasingly advantaged? Trends in relative and absolute mobility of homeownership in Europe. *European Sociological Review*. doi: [10.1093/esr/jcag026](https://doi.org/10.1093/esr/jcag026) \| [Preprint](https://doi.org/10.31219/osf.io/zdu2n_v1)
 
-Lersch, Philipp M., Schnitzlein, Daniel D., Pfeffer, Fabian T. & Grabka, Markus M. (Forthcoming): Wealth among Siblings in Germany. *European Sociological Review*. [Preprint](https://docs.iza.org/dp19035.pdf) \| [Replication files](https://doi.org/10.5281/zenodo.23394215)
+Lersch, Philipp M., Schnitzlein, Daniel D., Pfeffer, Fabian T. & Grabka, Markus M. (Forthcoming): Wealth among Siblings in Germany. *European Sociological Review*.doi: [10.1093/esr/jcag053](https://doi.org/10.1093/esr/jcag053) \| [Preprint](https://docs.iza.org/dp19035.pdf) \| [Replication files](https://doi.org/10.5281/zenodo.23394215)
 
 #### 2026
 
